@@ -1,0 +1,6 @@
+similarity.pkl
+.idea/
+anaconda_projects/
+__pycache__/
+.venv/
+.env
